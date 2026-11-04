@@ -22,4 +22,3 @@ def test_home_route_returns_200():
     client = app.app.test_client()
     response = client.get("/")
     assert response.status_code == 200
-
