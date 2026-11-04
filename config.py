@@ -1,3 +1,5 @@
+"""Configuration for SchoolGo; loads secrets from the environment."""
+
 import os
 from dotenv import load_dotenv
 
